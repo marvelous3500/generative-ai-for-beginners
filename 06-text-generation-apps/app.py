@@ -2,6 +2,8 @@ import openai
 import os
 import dotenv
 
+import utils.transport
+import utils.session
 # import dotenv
 dotenv.load_dotenv()
 
